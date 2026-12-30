@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Silla de madera",
+    "detail": "Confortable, muy buen estado",
+    "price": 250,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Lámpara de pie",
+    "detail": "Funciona perfecto, color blanco",
+    "price": 120,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Juego de platos",
+    "detail": "Sin grietas, completo",
+    "price": 80,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Ratón inalámbrico",
+    "detail": "Usado, funciona bien",
+    "price": 60,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Cafetera eléctrica",
+    "detail": "Poco uso, funciona",
+    "price": 300,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Secadora de pelo",
+    "detail": "Buen estado, sin daños",
+    "price": 180,
+    "zone": "Zona 4"
+  }
+]

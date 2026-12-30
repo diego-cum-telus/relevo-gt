@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "slug": "relevo-gt",
+    "name": "Relevo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.diegocumtelus.relevogt"
+    },
+    "android": {
+      "package": "com.diegocumtelus.relevogt",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
